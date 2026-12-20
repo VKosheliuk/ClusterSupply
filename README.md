@@ -22,13 +22,22 @@ ClusterSupply also plans to integrate existing signature and provenance verifica
 - Provide verification results through a REST API.
 - Demonstrate integration with Kubernetes admission control.
 
-## Documentation
+## Project Documentation
 
-- [Problem Statement](docs/problem-statement.md)
-- [Technical Architecture](docs/technical-architecture.md)
-- [System Architecture Diagram](docs/figures/01-system-architecture.md)
-- [MPIR Workflow Diagram](docs/figures/02-mpir-workflow.md)
-- [Kubernetes Integration Diagram](docs/figures/03-kubernetes-integration.md)
+| Document | Description |
+|---|---|
+| [Problem Statement](docs/problem-statement.md) | Background and problem definition |
+| [Technical Architecture](docs/technical-architecture.md) | System components and architecture |
+| [Development Roadmap](docs/roadmap.md) | Six-month development plan |
+| [System Requirements](docs/requirements.md) | Functional and non-functional requirements |
+| [MPIR Specification](docs/mpir-specification.md) | Package identity resolution methodology |
+| [Evaluation Plan](docs/evaluation-plan.md) | Testing methodology and evaluation metrics |
+
+### Architecture Diagrams
+
+- [Overall System Architecture](docs/figures/01-system-architecture.md)
+- [MPIR Workflow](docs/figures/02-mpir-workflow.md)
+- [Kubernetes Integration](docs/figures/03-kubernetes-integration.md)
 
 ## Planned Technology Stack
 
