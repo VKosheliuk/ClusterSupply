@@ -1,4 +1,4 @@
-# ClusterSupply_1
+# ClusterSupply
 
 **An open-source toolkit for software supply-chain metadata correlation and verification.**
 
