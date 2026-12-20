@@ -159,6 +159,12 @@ Technical feedback, issue reports, and suggestions related to package metadata i
 
 Contribution instructions, development setup, and testing procedures will be documented as the implementation progresses.
 
+## Project
+
+ClusterSupply is developed within the CodeSupply initiative,
+contributing to the Open Internet Stack through open-source
+software supply-chain security tooling.
+
 ## License
 
 This project is licensed under the [Apache License, Version 2.0](LICENSE).
